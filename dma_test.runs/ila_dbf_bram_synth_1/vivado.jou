@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Aug  4 16:18:29 2025
+# Process ID: 21492
+# Current directory: C:/Users/dell/Desktop/DBF_1/dma_test.runs/ila_dbf_bram_synth_1
+# Command line: vivado.exe -log ila_dbf_bram.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ila_dbf_bram.tcl
+# Log file: C:/Users/dell/Desktop/DBF_1/dma_test.runs/ila_dbf_bram_synth_1/ila_dbf_bram.vds
+# Journal file: C:/Users/dell/Desktop/DBF_1/dma_test.runs/ila_dbf_bram_synth_1\vivado.jou
+#-----------------------------------------------------------
+source ila_dbf_bram.tcl -notrace

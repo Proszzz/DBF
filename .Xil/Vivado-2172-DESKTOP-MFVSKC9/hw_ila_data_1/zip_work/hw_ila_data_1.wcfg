@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="C:/Users/dell/Desktop/DBF_1/dma_test.hw/hw_1/wave/hw_ila_data_1/hw_ila_data_1.wdb" id="1">
+         <top_modules>
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="1024001fs"></ZoomEndTime>
+      <Cursor1Time time="563000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="376"></NameColumnWidth>
+      <ValueColumnWidth column_width="84"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="12" />
+   <wave_markers>
+   </wave_markers>
+   <wvobject fp_name="u_radar_system/u_dbf/current_mode" type="logic">
+      <obj_property name="ElementShortName">u_radar_system/u_dbf/current_mode</obj_property>
+      <obj_property name="ObjectShortName">current_mode</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="u_radar_system/u_dbf/dbf_state" type="array">
+      <obj_property name="ElementShortName">u_radar_system/u_dbf/dbf_state[2:0]</obj_property>
+      <obj_property name="ObjectShortName">dbf_state[2:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="u_radar_system/u_dbf/weight_state" type="array">
+      <obj_property name="ElementShortName">u_radar_system/u_dbf/weight_state[1:0]</obj_property>
+      <obj_property name="ObjectShortName">weight_state[1:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="u_radar_system/u_dbf/weight_cache_valid" type="logic">
+      <obj_property name="ElementShortName">u_radar_system/u_dbf/weight_cache_valid</obj_property>
+      <obj_property name="ObjectShortName">weight_cache_valid</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="u_radar_system/u_dbf/weight_load_cnt" type="array">
+      <obj_property name="ElementShortName">u_radar_system/u_dbf/weight_load_cnt[7:0]</obj_property>
+      <obj_property name="ObjectShortName">weight_load_cnt[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="u_radar_system/u_dbf/s_axis_tdata" type="array">
+      <obj_property name="ElementShortName">u_radar_system/u_dbf/s_axis_tdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axis_tdata[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="u_radar_system/u_dbf/beam_idx" type="array">
+      <obj_property name="ElementShortName">u_radar_system/u_dbf/beam_idx[5:0]</obj_property>
+      <obj_property name="ObjectShortName">beam_idx[5:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="u_radar_system/u_dbf/ant_cnt" type="array">
+      <obj_property name="ElementShortName">u_radar_system/u_dbf/ant_cnt[7:0]</obj_property>
+      <obj_property name="ObjectShortName">ant_cnt[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="u_radar_system/u_dbf/m_axis_tdata" type="array">
+      <obj_property name="ElementShortName">u_radar_system/u_dbf/m_axis_tdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axis_tdata[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="u_radar_system/u_dbf/m_axis_tlast" type="logic">
+      <obj_property name="ElementShortName">u_radar_system/u_dbf/m_axis_tlast</obj_property>
+      <obj_property name="ObjectShortName">m_axis_tlast</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="u_radar_system/u_dbf/m_axis_tvalid" type="logic">
+      <obj_property name="ElementShortName">u_radar_system/u_dbf/m_axis_tvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axis_tvalid</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="u_radar_system/u_dbf/m_axis_range_bin" type="array">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">u_radar_system/u_dbf/m_axis_range_bin[7:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axis_range_bin[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+</wave_config>

@@ -1,0 +1,2 @@
+ila_doppler.v,verilog,xil_defaultlib,../../../../dma_test.srcs/sources_1/ip/ila_doppler/sim/ila_doppler.v,incdir="../../../../dma_test.srcs/sources_1/ip/ila_doppler/hdl/verilog"
+glbl.v,Verilog,xil_defaultlib,glbl.v
